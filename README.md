@@ -21,7 +21,7 @@ Totally AI Generated
 
 ### 1. Клонирование репозитория
 
-git clone https://github.com/ваш-логин/cafe_guest_counter.git
+git clone https://github.com/zerokenyany/NeonGuestimateAI
 cd cafe_guest_counter
 
 ### 2. Ручная установка
