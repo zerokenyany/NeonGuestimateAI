@@ -22,7 +22,7 @@ Totally AI Generated
 ### 1. Клонирование репозитория
 
 git clone https://github.com/zerokenyany/NeonGuestimateAI
-cd cafe_guest_counter
+cd NeonGuestimateAI
 
 ### 2. Ручная установка
 Создайте виртуальное окружение и установите зависимости:
